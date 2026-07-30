@@ -1,0 +1,76 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Images generated during processing
+data/frames/*
+!data/frames/.gitkeep
+
+# Raw and processed data
+data/raw_videos/*
+!data/raw_videos/.gitkeep
+
+data/processed_videos/*
+!data/processed_videos/.gitkeep
+
+data/train/*
+!data/train/.gitkeep
+
+data/validation/*
+!data/validation/.gitkeep
+
+data/test/*
+!data/test/.gitkeep
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Experiment outputs
+runs/
+outputs/
+logs/
+mlruns/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports
+reports/player_reports/*
+!reports/player_reports/.gitkeep
+
+reports/evaluation/*
+!reports/evaluation/.gitkeep

@@ -1,0 +1,11 @@
+opencv-python
+ultralytics
+mediapipe
+numpy
+pandas
+scikit-learn
+matplotlib
+plotly
+streamlit
+sqlalchemy
+pytest
